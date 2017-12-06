@@ -18,11 +18,46 @@
 - สามารถกลับมาแก้ไขรายละเอียดกลุ่มได้หากกดค้าง
 - หรือลบกลุ่มด้วยวิธีเดียวกัน
 4. ในกลุ่มที่สร้างไว้ก็จะบอกข้อมูลรายละเอียดตามที่สร้าง
-- INCOME หมายถึง รายการรายรับ (ที่ต้องจัดการ)
-- EXPENSE หมายถึง รายการรายจ่าย (ที่ต้องจัดการ)
-- HISTORY หมายถึง ประวัติรายการที่จัดการไปแล้ว
+- "รายรับ" หมายถึง รายการรายรับ (ที่ต้องจัดการ)
+- "รายจ่าย" หมายถึง รายการรายจ่าย (ที่ต้องจัดการ)
+- "ประวัติ" หมายถึง ประวัติรายการที่จัดการไปแล้ว
 5. สามารถสร้างรายการที่ต้องการได้
 - หากจะสร้างรายการรายรับให้อยู่ที่ tab INCOME และ รายจ่ายให้อยู่ที่ tab EXPENSE
 - ใส่คำบรรยายรายการและจำนวนเงินที่ต้องการ
 6. สามารถเลื่อนปัดขวา 👆➡ รายการที่จัดการแล้วเพื่ออัพเดตเงินในกลุ่ม
 - เงินจะเพิ่ม/ลด ตามรายการที่เลื่อนปัดขวา
+
+# API
+##  Facebook
+```
+ compile 'com.facebook.android:facebook-android-sdk:4.28.0'
+ compile 'com.facebook.android:facebook-login:4.28.0'
+```
+
+```Java
+FacebookSdk.sdkInitialize(getApplicationContext());
+
+loginButton = findViewById(R.id.login_button);
+        loginButton.setReadPermissions(Arrays.asList("public_profile, email, user_birthday, user_friends"));
+        callbackManager = CallbackManager.Factory.create();
+        loginButton.registerCallback(callbackManager, new FacebookCallback<LoginResult>() {
+            @Override
+            public void onSuccess(LoginResult loginResult) {
+                GraphRequest request = GraphRequest.newMeRequest(loginResult.getAccessToken(), new GraphRequest.GraphJSONObjectCallback() {
+                    @Override
+                    public void onCompleted(JSONObject object, GraphResponse response) {
+                        Log.v("Main", response.toString());
+                        try {
+                            editor.putString("name", object.getString("name").toString());
+                            editor.putString("imageid", object.getString("id").toString());
+
+                            addUser(object);
+                        } catch (JSONException e) {
+                            e.printStackTrace();
+                        }
+                        editor.commit();
+                        setProfileToView(object);
+                    }
+                });
+                Toast.makeText(MainActivity.this, "Login Success", Toast.LENGTH_SHORT).show();
+```
