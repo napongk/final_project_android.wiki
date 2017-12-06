@@ -3,6 +3,7 @@
 - สามารถสร้างกลุ่มงบประมาณได้
 - เพิ่ม/แก้ไข/ลบ กลุ่มงบประมาณได้
 - สร้างรายการงบประมาณได้ในกลุ่ม
+- ชวนเพื่อนเข้ากลุ่มได้
 
 ## วิธีใช้
 **แอพพลิเคชั่นนี้เอาไว้จดบันทึกสิ่งที่จำเป็นต้องรับ(รายรับ) สิ่งที่จำเป็นต้องจ่าย(รายจ่าย) สำหรับกลุ่มงาน**
@@ -65,3 +66,16 @@ loginButton = findViewById(R.id.login_button);
 # Database
 - ใช้ Firebase เข้าไปดูได้ที่ https://ourbudget-c2807.firebaseio.com/
 
+# หน้าตาตัวอย่างของ ourBudget
+<img src="https://drive.google.com/uc?id=11LsfIpOLlLqbmmk_gDRGstuisJTIcNbe" width="270" height="500">
+<img src="https://drive.google.com/uc?id=1tiTpSVzSUWXC0ZoX-oiwbjbpcooQG-aS" width="270" height="500">
+<img src="https://drive.google.com/uc?id=1tMkN2HKVM7itw2CTFFfB1XlhoEDljGUJ" width="270" height="500">
+<img src="https://drive.google.com/uc?id=1wcVn1E4Yd6usvUW7zWeTt2DU-GQYF12h" width="270" height="500">
+<img src="https://drive.google.com/uc?id=1A3Fhr4vUoox2gaFxTFgXTpGrfRd8_Gfs" width="270" height="500">
+<img src="https://drive.google.com/uc?id=1btPDai1TQ2N7zL9nsRVwSxp3zL7BQTpq" width="270" height="500">
+<img src="https://drive.google.com/uc?id=1i-mAxF-AT6vKxiNoBQNzEfEDrLtrMAPX" width="270" height="500">
+
+# Link APK
+```
+https://goo.gl/KANo7H
+```
