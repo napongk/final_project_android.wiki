@@ -84,5 +84,5 @@ loginButton = findViewById(R.id.login_button);
 
 # Link APK
 ```
-https://goo.gl/7MMdmJ
+https://goo.gl/eGCnHT
 ```
