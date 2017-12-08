@@ -92,3 +92,7 @@ https://youtu.be/KQZ0ql7VYnk
 ```
 https://goo.gl/dSHj4M
 ```
+
+# on Play store
+[![playstore](https://drive.google.com/uc?id=1yNivdlzJKzwfnPgoaSZ0sAsKUequ5ns1)]
+https://play.google.com/store/apps/details?id=budgetapp.napkkk.ourbudget2
